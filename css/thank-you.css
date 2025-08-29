@@ -1,0 +1,36 @@
+.thank-you{
+  margin-bottom: 6rem;
+}
+.thank-you p{
+  font-size: 1rem;
+  margin-bottom: 1rem;
+}
+.thank-you__emoji {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.thank-you a{
+  border: 1px solid #e0e7ff;
+  margin-top: 3rem;
+  display: block;
+  text-decoration: none;
+  color: #000000;
+  text-align: center;
+  font-weight: 300;
+  font-size: .73rem;
+  border-radius: 8px;
+  padding: 1rem 3.5rem;
+  transition: background 0.3s ease;
+}
+@media screen and (min-width: 576px) {
+  .thank-you a {
+    width: fit-content;
+  }
+}
+
+.thank-you a:hover{
+  background: #6272a3;
+  color: #f6f6f6;
+  border-color: #6272a3;
+}
