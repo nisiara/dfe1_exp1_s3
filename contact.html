@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Somos la tienda de videojuegos más completa, con las últimas novedades y ofertas exclusivas.">
+  <link rel="canonical" href="https://www.gameandplay.cl">
+  <title>Contacto | Next Up Games</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lexend+Deca:wght@100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/comun.css">
+  <link rel="stylesheet" href="css/contact.css">
+</head>
+<body>
+  <header>
+    <h1>
+      <span>next up games</span>
+      <img src="images/logo.png" alt="next up games" width="180" height="72">
+    </h1>
+    
+    <nav class="menu">
+      <ul>
+        <li><a class="menu__link" href="index.html">Inicio</a></li>
+        <li><a class="menu__link" href="#">Ofertas</a></li>
+        <li><a class="menu__link" href="#">Consolas</a></li>
+        <li><a class="menu__link" href="#">Accesorios</a></li>
+        <li><a class="menu__link menu__link--active" href="contact.html" aria-current="page">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section class="contact">
+      <h2>Contacto</h2>
+      <p>Si tienes alguna pregunta o consulta, no dudes en ponerte en contacto con nosotros a través del siguiente formulario:</p>
+      <form action="thank-you.html" method="post" class="contact__form">
+        <fieldset>
+          <legend>Información de contacto</legend>
+          <div class="contact__input">
+            <label for="name">Nombre:</label>
+            <input name="name" required>
+          </div>
+          <div class="contact__input">
+            <label for="name">Apellido:</label>
+            <input name="last-name" required>
+          </div>
+          <div class="contact__input">
+            <label for="email">Correo electrónico:</label>
+            <input type="email" name="email" required>
+          </div>
+          <div class="contact__input">
+            <label for="email">Teléfono:</label>
+            <input type="tel" name="phone">
+          </div>
+        </fieldset>
+        
+        <fieldset>
+          <legend>Mensaje</legend>
+          <div class="contact__input">
+            <select name="asunto" required>
+              <option value="consulta">Consulta</option>
+              <option value="sugerencia">Sugerencia</option>
+              <option value="reclamo">Reclamo</option>
+            </select>
+          </div>
+          <div class="contact__input">
+            <label for="message">Mensaje:</label>
+            <textarea id="message" name="message" rows="8" required></textarea>
+          </div>
+
+          <button class="contact__submit">Enviar</button>
+        </fieldset>
+      </form>
+    </section>
+  </main>
+  <hr>
+  <footer>
+    <address>
+      <a href="mailto:contacto@gameandplay.cl">contacto@nextupgames.cl</a><br>
+      <a href="tel:+56987654321">+56 9 8765 4321</a>
+    </address>
+  </footer>
+  
+</body>
+</html>
+

@@ -10,7 +10,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Lexend+Deca:wght@100..900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/comun.css">
+  <link rel="stylesheet" href="css/index.css">
 </head>
 <body>
   <header>
@@ -19,13 +20,13 @@
       <img src="images/logo.png" alt="next up games" width="180" height="72">
     </h1>
     
-    <nav>
+    <nav class="menu">
       <ul>
-        <li><a href="index.html" aria-current="page">Inicio</a></li>
-        <li><a href="#">Ofertas</a></li>
-        <li><a href="#">Consolas</a></li>
-        <li><a href="#">Accesorios</a></li>
-        <li><a href="#">Contacto</a></li>
+        <li><a class="menu__link menu__link--active" href="index.html" aria-current="page">Inicio</a></li>
+        <li><a class="menu__link" href="#">Ofertas</a></li>
+        <li><a class="menu__link" href="#">Consolas</a></li>
+        <li><a class="menu__link" href="#">Accesorios</a></li>
+        <li><a class="menu__link" href="contact.html">Contacto</a></li>
       </ul>
     </nav>
   </header>
@@ -103,12 +104,13 @@
         <div class="featured-game__details">
           <h3 class="featured-game__name">Street fighter 6</h3>
           <span class="featured-game__platform">PS5 - XBox - PC</span>
-          <p class="featured-game__description">Un catálogo diverso de 18 luchadores
-Juega con los maestros legendarios y los nuevos favoritos del público, como Ryu, Chun-Li, Luke, Jamie y muchos más, en esta nueva edición donde cada personaje cuenta con rediseños impresionantes y especiales cinemáticos emocionantes.</p>
+          <p class="featured-game__description">
+            Un catálogo diverso de 18 luchadores. Juega con los maestros legendarios y los nuevos favoritos del público, como Ryu, Chun-Li, Luke, Jamie y muchos más, 
+            en esta nueva edición donde cada personaje cuenta con rediseños impresionantes y especiales cinemáticos emocionantes.
+          </p>
           <b class="featured-game__price">Precio: $19.990</b>
           <a href="#" class="featured-game__link">Ver detalle</a>
         </div>  
-        
         </article>
         
         <article class="featured-game">
