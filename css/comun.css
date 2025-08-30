@@ -1,3 +1,24 @@
+:root{
+  --color-primary: #6272a3;
+  --color-secondary: #d4dfff;
+  /* --color-tertiary: #404a5c; */
+  --color-background: #f4f8ff;
+  --color-text: #2d2d2d;
+  --font-family: "Lexend Deca", sans-serif;
+  --shadow: 8px 8px 20px rgba(69, 164, 242, 0.23);
+  --text-xxxs: 0.5764rem;
+  --text-xxs: 0.6917rem;
+  --text-xs: 0.83rem;
+  --text-sm: 0.996rem; 
+  --text-md: 1.1952rem;
+  --text-lg: 1.4342rem;
+  --text-xl: 1.7211rem;
+  --text-xxl: 2.0653rem;
+
+  --border-lg: 12px;
+  --border-md: 8px;
+  --border-sm: 4px;
+}
 *{
   margin: 0;
   padding: 0;
@@ -9,20 +30,24 @@ html {
 }
 
 body{
-  font-family: "Lexend Deca", sans-serif;
-  font-optical-sizing: auto;
-  color: #393842;
+  font-family: var(--font-family);
+  color: var(--color-text);
+  font-weight: 300;
 }
 
-h6 { font-size: 0.83rem; }
-h5 { font-size: 0.996rem; }
-h4 { font-size: 1.1952rem; }
-h3 { font-size: 1.4342rem; }
-h2 { font-size: 1.7211rem; }
-h1 { font-size: 2.0653rem; }
-.display { font-size: 2.4784rem; }
+h6 { font-size: var(--text-xs); }
+h5 { font-size: var(--text-sm); }
+h4 { font-size: var(--text-md); }
+h3 { font-size: var(--text-lg); }
+h2 { font-size: var(--text-xl); }
+h1 { font-size: var(--text-xxl); }
 
-p { font-size: 0.83rem; }
+p { font-size: var(--text-xs); }
+
+a{
+  color: inherit;
+  text-decoration: none;
+}
 
 hr{
   border: none;
@@ -56,7 +81,11 @@ header h1 span{
 .menu{
   width: 100%;
 }
-
+@media screen and (max-width: 767px) {
+  .menu {
+    margin-top: 1rem;
+  }
+}
 .menu ul {
   display: flex;
   text-align: center;
@@ -65,7 +94,7 @@ header h1 span{
 }
 @media screen and (max-width: 767px) {
   .menu ul {
-    flex-direction: column;
+    justify-content: center;
   }
 }
 @media screen and (min-width: 768px) {
@@ -73,18 +102,14 @@ header h1 span{
     justify-content: flex-end;
   }
 }
-
 .menu__link{
-  text-decoration: none;
-  color: inherit;
   text-transform: uppercase;
   font-size: 0.796rem;
   font-weight: 600;
 }
-
 .menu__link--active {
   font-weight: 700;
-  border-bottom: 2px solid #000000;
+  border-bottom: 2px solid var(--color-text)
 }
 
 
@@ -102,7 +127,6 @@ footer address{
 }
 
 footer a{
-  text-decoration: none;
   font-style: normal;
-  color: #191919;
+  color: var(--color-text);
 }
